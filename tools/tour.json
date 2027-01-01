@@ -1,0 +1,43 @@
+{
+  "title": "Signals under scrutiny",
+  "slug": "signals",
+  "compose": "anushka-007-signals",
+  "port": 8777,
+  "cases": [
+    {
+      "name": "Paired contrasts",
+      "controls": {},
+      "expect": {
+        "pairs": 11,
+        "probes": 54675,
+        "current.0.total": 1921,
+        "current.0.retained": 797,
+        "current.1.total": 0,
+        "min_bh": 0.090546815805
+      }
+    },
+    {
+      "name": "Period sensitivity",
+      "controls": {
+        "model": "period"
+      },
+      "expect": {
+        "current.0.total": 3159,
+        "current.0.retained": 1160,
+        "current.1.total": 0,
+        "min_bh": 0.18094721262
+      }
+    },
+    {
+      "name": "Effect threshold of 0.25",
+      "controls": {
+        "cutoff": 0.25
+      },
+      "expect": {
+        "current.0.total": 104,
+        "current.0.retained": 17,
+        "current.1.total": 0
+      }
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 Which conclusions survive when a small crossover study measures thousands of RNA signals at once?
 
+**New here?** Open this clone in Codex and type **`setup`**. You’ll get an explanation in plain language, a technical research walkthrough, Docker checks and a guided experiment. For a terminal start run `python3 tools/setup.py` or follow the [step-by-step guide](SETUP.md).
+
 **007 · nutrition-gene-stats · Exploratory pilot**
 
 Multiplicity audit · GSE27386 · 11 paired participants
